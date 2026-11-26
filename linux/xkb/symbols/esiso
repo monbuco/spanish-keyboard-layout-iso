@@ -53,7 +53,7 @@ xkb_symbols "basic" {
     key <AC07> { [           j,          J,    downarrow,       uparrow ] }; // ↓ ↑
     key <AC08> { [           k,          K, partialderivative, paragraph ] }; // ∂ ¶
     key <AC09> { [           l,          L, Greek_lambda,         U20BA ] }; // λ ₺
-    key <AC10> { [      ntilde,     Ntilde,    permille,         U2031 ] }; // ñ Ñ ‰ ‱
+    key <AC10> { [      ntilde,     Ntilde,       U2030,         U2031 ] }; // ñ Ñ ‰ ‱
     key <AC11> { [  apostrophe,   quotedbl,    braceleft,    dead_macron ] }; // ' " { ¯
     key <AC12> { [       slash,  backslash,  braceright,     dead_caron ] }; // / \ } ˇ
 

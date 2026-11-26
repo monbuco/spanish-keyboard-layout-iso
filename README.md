@@ -2,16 +2,18 @@
 
 A **Spanish keyboard layout for standard ISO hardware** (105 keys, with the ISO key left of Z). It optimizes everyday Spanish for **Spain and Latin America** on the form factor already common in those markets, so writing and coding stay comfortable and consistent on the same board.
 
-ISO is the usual keyboard geometry in Europe and in much of the Spanish-speaking world. The project starts as a **software layout** and may include a **physical keycap template** (legend kit) so the same map can be printed on Cherry-profile caps for ISO boards.
+ISO is the usual keyboard geometry in Europe and in much of the Spanish-speaking world. The project starts as a **software layout** and already has a **physical keycap template** (legend kit) so the same map can be printed on Cherry-profile caps for ISO boards.
 
 System name: **Spanish (ISO Int)**. Layout id: `esiso`. Desktop bar indicator: **es**.
+
+Related: [Spanish (ANSI)](https://github.com/monbuco/spanish-keyboard-layout-ansi) for standard ANSI hardware.
 
 | Platform | Files | Guide |
 |---|---|---|
 | Linux (XKB) | [`linux/xkb/`](linux/xkb/) | [`linux.md`](linux.md) |
 | Windows | [`windows/esiso.klc`](windows/esiso.klc) | [`windows.md`](windows.md) |
 | macOS | build with Ukelele | [`macos.md`](macos.md) |
-| Physical keycaps | (pending) | [Physical keycaps](#physical-keycaps-yuzu) |
+| Physical keycaps | [Yuzu ESISO set](https://yuzukeycaps.com/c/b64f62a1-345e-47ac-9989-c7e3e8a26892) | [Physical keycaps](#physical-keycaps-yuzu) |
 
 ## Why this layout
 
@@ -110,11 +112,9 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 
 ## Physical keycaps (Yuzu)
 
-Custom Cherry keycaps for this layout are pending on Yuzu. When the link exists, you will be able to fork the set, change colours, or edit legends before ordering.
+Custom Cherry keycaps for ESISO are shared on [Yuzu](https://yuzukeycaps.com/c/b64f62a1-345e-47ac-9989-c7e3e8a26892). Open that link to fork the set, change colours, or edit legends before ordering.
 
-<!-- ![Spanish (ISO Int) custom keycaps on Yuzu](physical/esiso-yuzu.png) -->
-
-The published template will use an **Ubuntu** logo on Super. Change that key to match your OS:
+The published template uses an **Ubuntu** logo on Super. Change that key to match your OS:
 
 - **Linux / Ubuntu** — keep the Ubuntu mark, or use a generic Super / Tux legend
 - **Windows** — Windows logo on Super / Win

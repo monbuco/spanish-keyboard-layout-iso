@@ -28,7 +28,7 @@ xkb_symbols "basic" {
     key <AE12> { [    question,     exclam,    copyright,        U2E2E ] }; // ? ! © ⸮
 
 
-    // Top letter row: { } [ ] right of P; AltGr + * on those keys.
+    // Top letter row (R2): accents next to vowels e/i/o/u; ' " after that.
     key <AD01> { [           q,          Q,     infinity,       section ] }; // ∞ §
     key <AD02> { [           w,          W,  Greek_omega,       WonSign ] }; // ω ₩
     key <AD03> { [           e,          E, Greek_epsilon,  Greek_OMEGA ] }; // ε Ω
@@ -39,11 +39,11 @@ xkb_symbols "basic" {
     key <AD08> { [           i,          I,     integral,         U20B9 ] }; // ∫ ₹
     key <AD09> { [           o,          O,           oe,            OE ] }; // œ Œ
     key <AD10> { [           p,          P,     Greek_pi,         U220F ] }; // π ∏
-    key <AD11> { [  braceleft, bracketleft,        plus,    dead_macron ] }; // { [ + ¯
-    key <AD12> { [ braceright, bracketright,   asterisk,     dead_caron ] }; // } ] * ˇ
+    key <AD11> { [  dead_acute, dead_diaeresis,  dead_tilde,    dead_grave ] }; // ´ ¨ ~ ` (AltGr ~ dead for ã õ; AltGr+Shift ` dead for à)
+    key <AD12> { [  apostrophe,   quotedbl,    multiply, dead_circumflex ] }; // ' " × ^ (AltGr+Shift ^ dead for â ê ô)
 
 
-    // Home row: ñ where ; is on US; ISO <AC12> next to Enter.
+    // Home row (R3): ñ; { } [ ] on the pair right of ñ (coding).
     key <AC01> { [           a,          A,           ae,            AE ] }; // æ Æ
     key <AC02> { [           s,          S, Greek_sigma,         U2211 ] }; // σ ∑
     key <AC03> { [           d,          D, Greek_delta,   Greek_DELTA ] }; // δ Δ
@@ -54,8 +54,8 @@ xkb_symbols "basic" {
     key <AC08> { [           k,          K, partialderivative, paragraph ] }; // ∂ ¶
     key <AC09> { [           l,          L, Greek_lambda,         U20BA ] }; // λ ₺
     key <AC10> { [      ntilde,     Ntilde,       U2030,         U2031 ] }; // ñ Ñ ‰ ‱
-    key <AC11> { [  dead_acute, dead_diaeresis,  dead_tilde,    dead_grave ] }; // ´ ¨ ~ ` (AltGr ~ dead for ã õ; AltGr+Shift ` dead for à)
-    key <AC12> { [  apostrophe,   quotedbl,    multiply, dead_circumflex ] }; // ' " × ^ (AltGr+Shift ^ dead for â ê ô)
+    key <AC11> { [  braceleft, bracketleft,        plus,    dead_macron ] }; // { [ + ¯
+    key <AC12> { [ braceright, bracketright,   asterisk,     dead_caron ] }; // } ] * ˇ
 
 
     // ISO key left of Z: / \ | ( < > live on Shift of 6 / 7 )

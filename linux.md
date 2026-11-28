@@ -8,7 +8,7 @@ The name that appears is **Spanish (ISO Int)**. The bar indicator is **ESISO**.
 
 AltGr is the right Alt key. The base `` ` `` key is a literal backtick. Dead accents are `´`, `¨`, AltGr tilde `~`, AltGr+Shift grave and circumflex `` ` `` / `^` (for Portuguese), the macron, the caron, and the two dead dots. Space after a dead accent types the accent alone.
 
-ISO hardware: `<` `>` live on the key left of Z. `/` `\` live on the ISO key left of Enter (next to `'`).
+ISO hardware: `/` `\` `|` live on the key left of Z. Accents `´` `'` sit right of `p`. Brackets `{` `}` sit right of `ñ`.
 
 ## User install
 
@@ -28,7 +28,7 @@ Log out and log back in. The desktop reads that folder at startup.
 
 Settings → Keyboard → Input Sources → Add.
 
-The first screen lists languages. Open **Spanish**, **Portuguese**, **English**, **Dutch**, or **French** and choose **Spanish (ISO Int)**.
+The first screen lists languages. Open **Spanish** and choose **Spanish (ISO Int)**.
 
 You can also open a country from the list (Spain, Colombia, …): the layout is registered for those countries as well.
 
@@ -61,4 +61,4 @@ An update of the `xkb-data` package can rewrite the files in `/usr/share/X11/xkb
 
 ## Check
 
-With Spanish (ISO Int) active: `¿` sits unshifted to the right of `0`, and Shift on that key types `¡`. The next key is `?` / `!`. Shift+1 types `|`. AltGr+5 types `€`. AltGr+C types `ç`. The ISO key left of Z types `<` and `>`. The key next to `'` types `/` and `\`.
+With Spanish (ISO Int) active: `¿` sits unshifted to the right of `0`, and Shift on that key types `¡`. The next key is `?` / `!`. Shift+1 types `&`. Shift+0 types `=`. AltGr+5 types `€`. AltGr+C types `ç`. Right of `p`: dead `´` / `'`. Right of `ñ`: `{` `}`. The ISO key left of Z types `/` and `\`.

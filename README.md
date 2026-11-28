@@ -17,7 +17,7 @@ Related: [Spanish (ANSI)](https://github.com/monbuco/spanish-keyboard-layout-ans
 
 ## Why this layout
 
-The goal is a **Spanish-first ISO map** that balances **prose and coding** on one board for **Spain and LATAM**. Dead `´` `¨` sit on the letter row next to `p` (same row as `e` `i` `o` `u`), so accented vowels stay on one horizontal path; `ñ` and `¿` `¡` stay off AltGr. Coding gets `{` `}` unshifted (and `[` `]` on Shift) on the home row next to `ñ`, with `+` `*` on AltGr of those keys, and path/pipe symbols nearby—so you write and program without switching layouts.
+The goal is a **Spanish-first ISO map** that balances **prose and coding** on one board for **Spain and LATAM**. Dead `´` `¨` sit on the letter row next to `p` (same row as `e` `i` `o` `u`), so accented vowels stay on one horizontal path; `ñ` and `¿` `¡` stay off AltGr. Coding gets `{` `}` unshifted (and `[` `]` on Shift) on the home row next to `ñ`, with `+` `*` on AltGr of `¿` `?`, and path/pipe symbols nearby—so you write and program without switching layouts.
 
 It also targets a wider regional context. **Portuguese**, **Catalan**, **Dutch**, and **French** are used in South America and among Spain’s European neighbours; covering their common letters and digraphs (`ç`, `æ` `œ`, the Portuguese dead accents clustered on the `´` key, and the shared Latin diacritic set) keeps one board useful across that neighbourhood.
 
@@ -34,14 +34,13 @@ It also targets a wider regional context. **Portuguese**, **Catalan**, **Dutch**
 
 Letter row stays QWERTY. Map essentials (see layers below):
 
-- Dead `´` `¨` on the two keys right of `p` (vowel row); dead `~` on AltGr of `´`; `'` `"` on the next key
-- `ñ` `Ñ` on the home row; `{` `}` unshifted and `[` `]` on Shift on the two keys right of `ñ`; AltGr `+` `*` on those keys
-- `/` `\` on the ISO key left of Z; `|` on AltGr of that key
-- `¿` `¡` to the right of `0`; `?` `!` on the next key
-- Shift of `1` is `&`; Shift of `6`/`7` are `<` `>`; AltGr of `6`/`7` are `≤` `≥`; Shift of `0` is `=`
+- Dead `´` `¨` on the two keys right of `p` (vowel row); dead `~` on AltGr of `´`; `'` `"` on the next key (AltGr `×`)
+- `ñ` `Ñ` on the home row; `{` `}` unshifted and `[` `]` on Shift on the two keys right of `ñ`; AltGr `¬` `©` on those keys
+- `/` `\` on the ISO key left of Z; `|` on AltGr of that key; `÷` on AltGr+Shift of that key
+- `¿` `¡` to the right of `0`; `?` `!` on the next key; AltGr `+` `*` on those keys
+- Shift of `1` is `&`; Shift of `6`/`7` are `(` `)`; AltGr of `6`/`7` are `′` `″`; Shift of `8`/`9` are `<` `>`; AltGr of `8`/`9` are `≤` `≥`; Shift of `0` is `=`
 - `ç` `Ç` on AltGr+C / AltGr+Shift+C; `æ` `œ` on AltGr+A / AltGr+O
-- Dead `` ` `` and `^` on AltGr+Shift of `´` and `'` (Portuguese)
-- `€` on AltGr+5; `×` on AltGr of `'`; `÷` on AltGr+Shift of `/`; `¬` `©` on AltGr of `¿` `?`
+- Dead `` ` `` and `^` on AltGr+Shift of `´` and `'` (Portuguese); `€` on AltGr+5
 
 ## Layers
 
@@ -63,7 +62,7 @@ Letter row stays QWERTY. Map essentials (see layers below):
 
 ```
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
-│ ~ │ & │ @ │ # │ $ │ % │ < │ > │ ( │ ) │ = │ ¡ │ ! │ ◄─────  │
+│ ~ │ & │ @ │ # │ $ │ % │ ( │ ) │ < │ > │ = │ ¡ │ ! │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
 │ Tab │ Q │ W │ E │ R │ T │ Y │ U │ I │ O │ P │ ¨ │ " │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
@@ -77,11 +76,11 @@ Letter row stays QWERTY. Map essentials (see layers below):
 
 ```
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
-│ ^ │ º │ ª │ · │ ¢ │ € │ ≤ │ ≥ │ ′ │ ″ │ ° │ ¬ │ © │ ◄─────  │
+│ ^ │ º │ ª │ · │ ¢ │ € │ ′ │ ″ │ ≤ │ ≥ │ ° │ + │ * │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
 │ Tab │ ∞ │ ω │ ε │ ρ │ τ │ ← │ → │ ∫ │ œ │ π │ ~ │ × │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ + │ * │     │
+│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ ¬ │ © │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
 │Shft│ | │ « │ » │ ç │ ∇ │ β │ ν │ μ │ ≈ │ ̣  │ ≠ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
@@ -107,7 +106,7 @@ Letter row stays QWERTY. Map essentials (see layers below):
 - **Literals on `` ` ``:** base `` ` ``, Shift `~`, and AltGr `^` are all literal (not dead). Dead `^` is only AltGr+Shift+`'`.
 - **Portuguese:** AltGr+`´` then `a`/`o` → `ã`/`õ`; AltGr+Shift+`´` then `a` → `à`; AltGr+Shift+`'` then `a`/`e`/`o` → `â`/`ê`/`ô`. `ç` is AltGr+C.
 - **AltGr** is Right Alt (Option on macOS).
-- **Prose vs coding:** Accents on the vowel row next to `p`; brackets `{` `}` / `[` `]` on the home row next to `ñ` with AltGr `+` `*`. `/` `\` `|` on the ISO key left of Z; `&` on Shift+`1`; `<` `>` / `≤` `≥` on Shift/AltGr of `6`/`7`; `=` on Shift+`0`. `×` on AltGr+`'`; `÷` on AltGr+Shift+`/`.
+- **Prose vs coding:** Accents on the vowel row next to `p`; brackets `{` `}` / `[` `]` on the home row next to `ñ` (AltGr `¬` `©` there). `+` `*` on AltGr of `¿` `?`. `/` `\` `|` on the ISO key left of Z; `&` on Shift+`1`; `(` `)` on Shift+`6`/`7`; `<` `>` / `≤` `≥` on Shift/AltGr of `8`/`9`; `=` on Shift+`0`. `×` on AltGr+`'`; `÷` on AltGr+Shift+`/`.
 
 ## Physical keycaps (Yuzu)
 

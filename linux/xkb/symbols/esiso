@@ -19,13 +19,13 @@ xkb_symbols "basic" {
     key <AE03> { [           3, numbersign, periodcentered, threesuperior ] }; // 3 # · ³
     key <AE04> { [           4,     dollar,         cent,  foursuperior ] }; // 4 $ ¢ ⁴
     key <AE05> { [           5,    percent,     EuroSign,  fivesuperior ] }; // 5 % € ⁵
-    key <AE06> { [           6,       less, lessthanequal,   sixsuperior ] }; // 6 < ≤ ⁶
-    key <AE07> { [           7,    greater, greaterthanequal, sevensuperior ] }; // 7 > ≥ ⁷
-    key <AE08> { [           8,  parenleft,      minutes, eightsuperior ] }; // 8 ( ′ ⁸
-    key <AE09> { [           9, parenright,      seconds,  ninesuperior ] }; // 9 ) ″ ⁹
+    key <AE06> { [           6,  parenleft,      minutes,   sixsuperior ] }; // 6 ( ′ ⁶
+    key <AE07> { [           7, parenright,      seconds, sevensuperior ] }; // 7 ) ″ ⁷
+    key <AE08> { [           8,       less, lessthanequal, eightsuperior ] }; // 8 < ≤ ⁸
+    key <AE09> { [           9,    greater, greaterthanequal, ninesuperior ] }; // 9 > ≥ ⁹
     key <AE10> { [           0,      equal,       degree,  zerosuperior ] }; // 0 = ° ⁰
-    key <AE11> { [ questiondown, exclamdown,     notsign,     plusminus ] }; // ¿ ¡ ¬ ±
-    key <AE12> { [    question,     exclam,    copyright,        U2E2E ] }; // ? ! © ⸮
+    key <AE11> { [ questiondown, exclamdown,        plus,     plusminus ] }; // ¿ ¡ + ±
+    key <AE12> { [    question,     exclam,    asterisk,        U2E2E ] }; // ? ! * ⸮
 
 
     // Top letter row (R2): accents next to vowels e/i/o/u; ' " after that.
@@ -54,11 +54,11 @@ xkb_symbols "basic" {
     key <AC08> { [           k,          K, partialderivative, paragraph ] }; // ∂ ¶
     key <AC09> { [           l,          L, Greek_lambda,         U20BA ] }; // λ ₺
     key <AC10> { [      ntilde,     Ntilde,       U2030,         U2031 ] }; // ñ Ñ ‰ ‱
-    key <AC11> { [  braceleft, bracketleft,        plus,    dead_macron ] }; // { [ + ¯
-    key <AC12> { [ braceright, bracketright,   asterisk,     dead_caron ] }; // } ] * ˇ
+    key <AC11> { [  braceleft, bracketleft,     notsign,    dead_macron ] }; // { [ ¬ ¯
+    key <AC12> { [ braceright, bracketright,  copyright,     dead_caron ] }; // } ] © ˇ
 
 
-    // ISO key left of Z: / \ | ( < > live on Shift of 6 / 7 )
+    // ISO key left of Z: / \ | ( < > live on Shift of 8 / 9 )
     key <LSGT> { [       slash,  backslash,         bar,      division ] }; // / \ | ÷
 
     // Bottom row: - _ where / ? is on US; ç on AltGr+C.

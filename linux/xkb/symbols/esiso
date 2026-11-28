@@ -12,15 +12,15 @@ xkb_symbols "basic" {
     name[Group1] = "Spanish (ISO Int)";
 
     // Number row: Spanish punctuation on -/=; º ª and primes on AltGr.
-    key <TLDE> { [       grave, asciitilde,   dead_tilde,        U207A ] }; // ` ~ ~ ⁺ (` literal; AltGr ~ dead for ã õ)
+    key <TLDE> { [       grave, asciitilde, asciicircum,        U207A ] }; // ` ~ ^ ⁺ (all literal; dead ^ is AltGr+Shift of ')
 
-    key <AE01> { [           1,       bar,    masculine,    onesuperior ] }; // 1 | º ¹
+    key <AE01> { [           1,  ampersand,    masculine,    onesuperior ] }; // 1 & º ¹
     key <AE02> { [           2,        at,  ordfeminine,    twosuperior ] }; // 2 @ ª ²
     key <AE03> { [           3, numbersign, periodcentered, threesuperior ] }; // 3 # · ³
     key <AE04> { [           4,     dollar,         cent,  foursuperior ] }; // 4 $ ¢ ⁴
     key <AE05> { [           5,    percent,     EuroSign,  fivesuperior ] }; // 5 % € ⁵
-    key <AE06> { [           6, asciicircum,     notsign,   sixsuperior ] }; // 6 ^ ¬ ⁶
-    key <AE07> { [           7,  ampersand,    copyright, sevensuperior ] }; // 7 & © ⁷
+    key <AE06> { [           6,       less,     notsign,   sixsuperior ] }; // 6 < ¬ ⁶
+    key <AE07> { [           7,    greater,    copyright, sevensuperior ] }; // 7 > © ⁷
     key <AE08> { [           8,  parenleft,      minutes, eightsuperior ] }; // 8 ( ′ ⁸
     key <AE09> { [           9, parenright,      seconds,  ninesuperior ] }; // 9 ) ″ ⁹
     key <AE10> { [           0,      equal,       degree,  zerosuperior ] }; // 0 = ° ⁰
@@ -28,7 +28,7 @@ xkb_symbols "basic" {
     key <AE12> { [    question,     exclam,    division,        U2E2E ] }; // ? ! ÷ ⸮
 
 
-    // Top letter row: acute/diaeresis after P; + * where ] usually is on US.
+    // Top letter row: { } [ ] right of P; AltGr + * on those keys.
     key <AD01> { [           q,          Q,     infinity,       section ] }; // ∞ §
     key <AD02> { [           w,          W,  Greek_omega,       WonSign ] }; // ω ₩
     key <AD03> { [           e,          E, Greek_epsilon,  Greek_OMEGA ] }; // ε Ω
@@ -39,11 +39,11 @@ xkb_symbols "basic" {
     key <AD08> { [           i,          I,     integral,         U20B9 ] }; // ∫ ₹
     key <AD09> { [           o,          O,           oe,            OE ] }; // œ Œ
     key <AD10> { [           p,          P,     Greek_pi,         U220F ] }; // π ∏
-    key <AD11> { [  dead_acute, dead_diaeresis, bracketleft,    dead_grave ] }; // ´ ¨ [ ` (AltGr+Shift ` dead for à)
-    key <AD12> { [        plus,   asterisk, bracketright, dead_circumflex ] }; // + * ] ^ (AltGr+Shift ^ dead for â ê ô)
+    key <AD11> { [  braceleft, bracketleft,        plus,    dead_macron ] }; // { [ + ¯
+    key <AD12> { [ braceright, bracketright,   asterisk,     dead_caron ] }; // } ] * ˇ
 
 
-    // Home row: ñ where ; is on US; ISO <AC12> carries / \ }.
+    // Home row: ñ where ; is on US; ISO <AC12> next to Enter.
     key <AC01> { [           a,          A,           ae,            AE ] }; // æ Æ
     key <AC02> { [           s,          S, Greek_sigma,         U2211 ] }; // σ ∑
     key <AC03> { [           d,          D, Greek_delta,   Greek_DELTA ] }; // δ Δ
@@ -54,12 +54,12 @@ xkb_symbols "basic" {
     key <AC08> { [           k,          K, partialderivative, paragraph ] }; // ∂ ¶
     key <AC09> { [           l,          L, Greek_lambda,         U20BA ] }; // λ ₺
     key <AC10> { [      ntilde,     Ntilde,       U2030,         U2031 ] }; // ñ Ñ ‰ ‱
-    key <AC11> { [  apostrophe,   quotedbl,    braceleft,    dead_macron ] }; // ' " { ¯
-    key <AC12> { [       slash,  backslash,  braceright,     dead_caron ] }; // / \ } ˇ
+    key <AC11> { [  dead_acute, dead_diaeresis,  dead_tilde,    dead_grave ] }; // ´ ¨ ~ ` (AltGr ~ dead for ã õ; AltGr+Shift ` dead for à)
+    key <AC12> { [  apostrophe,   quotedbl,  VoidSymbol, dead_circumflex ] }; // ' " · ^ (AltGr+Shift ^ dead for â ê ô)
 
 
-    // ISO key left of Z: < >
-    key <LSGT> { [        less,    greater, lessthanequal, greaterthanequal ] }; // < > ≤ ≥
+    // ISO key left of Z: / \ | ( < > live on Shift of 6 / 7 )
+    key <LSGT> { [       slash,  backslash,         bar, greaterthanequal ] }; // / \ | ≥
 
     // Bottom row: - _ where / ? is on US; ç on AltGr+C.
     key <AB01> { [           z,          Z, guillemotleft, leftdoublequotemark ] }; // « “

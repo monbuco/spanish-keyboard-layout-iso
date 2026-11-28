@@ -4,7 +4,7 @@ A **Spanish keyboard layout for standard ISO hardware** (105 keys, with the ISO 
 
 ISO is the usual keyboard geometry in Europe and in much of the Spanish-speaking world. The project starts as a **software layout** and already has a **physical keycap template** (legend kit) so the same map can be printed on Cherry-profile caps for ISO boards.
 
-System name: **Spanish (ISO Int)**. Layout id: `esiso`. Desktop bar indicator: **es**.
+System name: **Spanish (ISO Int)**. Layout id: `esiso`. Desktop bar indicator: **ESISO**.
 
 Related: [Spanish (ANSI)](https://github.com/monbuco/spanish-keyboard-layout-ansi) for standard ANSI hardware.
 
@@ -17,32 +17,30 @@ Related: [Spanish (ANSI)](https://github.com/monbuco/spanish-keyboard-layout-ans
 
 ## Why this layout
 
-The goal is a **Spanish-first ISO map** that feels natural in both **Spain and LATAM**: accents and `ñ` on the base and Shift layers for fast prose, opening marks `¿` `¡` easy to reach, and programming brackets `{` `}` `[` `]` on AltGr in a pattern familiar to Spanish (Spain) coders—so you can write and code without switching layouts.
+The goal is a **Spanish-first ISO map** that balances **prose and coding** on one board for **Spain and LATAM**. Spanish stays on the home path: `ñ`, dead `´` `¨`, and `¿` `¡` without digging through AltGr. Coding gets the high-frequency symbols on easy chords: `{` `}` unshifted (and `[` `]` on Shift) next to `p`, with `+` `*` on AltGr of those same keys, and path/pipe symbols nearby—so you write and program without switching layouts.
 
-It also targets a wider regional context. **Portuguese**, **Catalan**, **Dutch**, and **French** are used in South America and among Spain’s European neighbours; covering their common letters and digraphs (`ç`, `æ` `œ`, the Portuguese dead accents, and the shared Latin diacritic set) keeps one board useful across that neighbourhood.
+It also targets a wider regional context. **Portuguese**, **Catalan**, **Dutch**, and **French** are used in South America and among Spain’s European neighbours; covering their common letters and digraphs (`ç`, `æ` `œ`, the Portuguese dead accents clustered on the `´` key, and the shared Latin diacritic set) keeps one board useful across that neighbourhood.
 
 **International scientific and financial notation** sits on the AltGr layers (operators, Greek letters, arrows, currencies, and related symbols), and the diacritics needed for **pinyin** and **IAST** are available for academic work.
 
 ## Goals
 
 - Work on a **standard ISO** keyboard used in Spain and Latin America.
-- Keep **Spanish writing and coding congruent**: diacritics and `ñ` off AltGr; `{` `}` `[` `]` via AltGr; `<` `>` on the ISO key.
+- Balance **Spanish prose and coding**: diacritics and `ñ` on base/Shift; brackets and common operators on the right of the letter block without leaving the home area for long.
 - Make **`¿` `¡`** easy: `¿` unshifted and `¡` on Shift of the same key; `?` `!` on the next key.
-- Stay practical for **Portugal / Brazil** (`ç`, dead `~` `^` `` ` ``), **France** (`æ` `œ`), **Catalan**, and **Dutch**, alongside Spanish.
+- Stay practical for **Portugal / Brazil** (`ç`, dead `~` on AltGr of `´`, dead `^` `` ` `` on AltGr+Shift), **France** (`æ` `œ`), **Catalan**, and **Dutch**, alongside Spanish.
 - Expose **scientific and financial** notation on AltGr layers.
 - Provide the **diacritics needed for pinyin and IAST** (macron, caron, dot above, dot below, and the usual acute / grave / diaeresis set).
 
-Letter row stays QWERTY. Spanish essentials use the ISO keys:
+Letter row stays QWERTY. Map essentials (see layers below):
 
-- `ñ` `Ñ` where US has `;` `:`
-- Dead `´` `¨` where US has `[` `{`
-- `¿` `¡` on one key to the right of `0`; `?` `!` on the next
-- `<` `>` on the ISO key (left of Z)
-- `/` `\` on the ISO key left of Enter (next to `'`)
-- `+` `*` on the key next to `´`
-- `ç` `Ç` on AltGr+C / AltGr+Shift+C
-- `æ` `œ` on AltGr+A / AltGr+O (`Æ` `Œ` with Shift)
-- Dead `~` on AltGr of `` ` ``; dead `` ` `` and `^` on AltGr+Shift of `´` and `+` (Portuguese)
+- `ñ` `Ñ` on the home row; dead `´` `¨` on the next key; dead `~` on AltGr of `´`; `'` `"` on the following key
+- `{` `}` unshifted and `[` `]` on Shift, on the two keys right of `p`; AltGr `+` `*` on those keys
+- `/` `\` on the ISO key left of Z; `|` on AltGr of that key
+- `¿` `¡` to the right of `0`; `?` `!` on the next key
+- Shift of `1` is `&`; Shift of `6`/`7` are `<` `>`; Shift of `0` is `=`
+- `ç` `Ç` on AltGr+C / AltGr+Shift+C; `æ` `œ` on AltGr+A / AltGr+O
+- Dead `` ` `` and `^` on AltGr+Shift of `´` and the following key (Portuguese)
 - `€` on AltGr+5; `×` `÷` on AltGr of `¿` `?`
 
 ## Layers
@@ -53,11 +51,11 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
 │ ` │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 0 │ ¿ │ ? │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
-│ Tab │ q │ w │ e │ r │ t │ y │ u │ i │ o │ p │ ´ │ + │ Enter │
+│ Tab │ q │ w │ e │ r │ t │ y │ u │ i │ o │ p │ { │ } │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ a │ s │ d │ f │ g │ h │ j │ k │ l │ ñ │ ' │ / │     │
+│ Caps │ a │ s │ d │ f │ g │ h │ j │ k │ l │ ñ │ ´ │ ' │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
-│Shft│ < │ z │ x │ c │ v │ b │ n │ m │ , │ . │ - │   Shift    │
+│Shft│ / │ z │ x │ c │ v │ b │ n │ m │ , │ . │ - │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
 ```
 
@@ -65,13 +63,13 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 
 ```
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
-│ ~ │ | │ @ │ # │ $ │ % │ ^ │ & │ ( │ ) │ = │ ¡ │ ! │ ◄─────  │
+│ ~ │ & │ @ │ # │ $ │ % │ < │ > │ ( │ ) │ = │ ¡ │ ! │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
-│ Tab │ Q │ W │ E │ R │ T │ Y │ U │ I │ O │ P │ ¨ │ * │ Enter │
+│ Tab │ Q │ W │ E │ R │ T │ Y │ U │ I │ O │ P │ [ │ ] │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ A │ S │ D │ F │ G │ H │ J │ K │ L │ Ñ │ " │ \ │     │
+│ Caps │ A │ S │ D │ F │ G │ H │ J │ K │ L │ Ñ │ ¨ │ " │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
-│Shft│ > │ Z │ X │ C │ V │ B │ N │ M │ ; │ : │ _ │   Shift    │
+│Shft│ \ │ Z │ X │ C │ V │ B │ N │ M │ ; │ : │ _ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
 ```
 
@@ -79,13 +77,13 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 
 ```
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
-│ ~ │ º │ ª │ · │ ¢ │ € │ ¬ │ © │ ′ │ ″ │ ° │ × │ ÷ │ ◄─────  │
+│ ^ │ º │ ª │ · │ ¢ │ € │ ¬ │ © │ ′ │ ″ │ ° │ × │ ÷ │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
-│ Tab │ ∞ │ ω │ ε │ ρ │ τ │ ← │ → │ ∫ │ œ │ π │ [ │ ] │ Enter │
+│ Tab │ ∞ │ ω │ ε │ ρ │ τ │ ← │ → │ ∫ │ œ │ π │ + │ * │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ { │ } │     │
+│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ ~ │   │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
-│Shft│ ≤ │ « │ » │ ç │ ∇ │ β │ ν │ μ │ ≈ │ ̣  │ ≠ │   Shift    │
+│Shft│ | │ « │ » │ ç │ ∇ │ β │ ν │ μ │ ≈ │ ̣  │ ≠ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
 ```
 
@@ -95,9 +93,9 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
 │ ⁺ │ ¹ │ ² │ ³ │ ⁴ │ ⁵ │ ⁶ │ ⁷ │ ⁸ │ ⁹ │ ⁰ │ ± │ ⸮ │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
-│ Tab │ § │ ₩ │ Ω │ ® │ ™ │ ¥ │ ॐ │ ₹ │ Œ │ ∏ │ ` │ ^ │ Enter │
+│ Tab │ § │ ₩ │ Ω │ ® │ ™ │ ¥ │ ॐ │ ₹ │ Œ │ ∏ │ ¯ │ ˇ │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ Æ │ ∑ │ Δ │ ƒ │ Γ │ α │ ↑ │ ¶ │ ₺ │ ‱ │ ¯ │ ˇ │     │
+│ Caps │ Æ │ ∑ │ Δ │ ƒ │ Γ │ α │ ↑ │ ¶ │ ₺ │ ‱ │ ` │ ^ │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
 │Shft│ ≥ │ “ │ ” │ Ç │ £ │ ₿ │ ₁ │ ₂ │ ₃ │ ˙ │ √ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
@@ -105,10 +103,11 @@ Letter row stays QWERTY. Spanish essentials use the ISO keys:
 
 ## Usage notes
 
-- **Dead keys:** `´`, `¨`, plus on AltGr / AltGr+Shift: tilde `~` (for Portuguese `ã` `õ`), grave `` ` `` (for `à`), circumflex `^` (for `â` `ê` `ô`), macron `¯`, caron `ˇ`, and dots `̣` / `˙`. Press the accent, then the letter (or space for the accent alone). The base `` ` `` key is a literal backtick, not dead.
-- **Portuguese:** AltGr+`` ` `` then `a`/`o` → `ã`/`õ`; AltGr+Shift+`+` then `a`/`e`/`o` → `â`/`ê`/`ô`; AltGr+Shift+`´` then `a` → `à`. `ç` is AltGr+C.
+- **Dead keys:** `´`, `¨` on the key right of `ñ`. AltGr on that key is dead tilde `~` (Portuguese `ã` `õ`). AltGr+Shift on `´` is dead grave `` ` `` (for `à`); AltGr+Shift on `'` is dead circumflex `^` (for `â` `ê` `ô`). Also: macron `¯`, caron `ˇ`, and dots `̣` / `˙`. Press the accent, then the letter (or space for the accent alone).
+- **Literals on `` ` ``:** base `` ` ``, Shift `~`, and AltGr `^` are all literal (not dead). Dead `^` is only AltGr+Shift+`'`.
+- **Portuguese:** AltGr+`´` then `a`/`o` → `ã`/`õ`; AltGr+Shift+`´` then `a` → `à`; AltGr+Shift+`'` then `a`/`e`/`o` → `â`/`ê`/`ô`. `ç` is AltGr+C.
 - **AltGr** is Right Alt (Option on macOS).
-- **Programming:** `[` `]` on AltGr of `´` `+`; `{` `}` on AltGr of `'` `/`. `<` `>` on the ISO key left of Z. `+` `*` on the key next to `´`. `×` `÷` on AltGr of `¿` `?`. Literal `~` and `^` stay on Shift of `` ` `` and `6`.
+- **Prose vs coding:** Spanish accents stay next to `ñ`; brackets `{` `}` / `[` `]` live unshifted/Shift next to `p` with AltGr `+` `*`. `/` `\` `|` on the ISO key left of Z; `&` on Shift+`1`; `<` `>` on Shift+`6`/`7`; `=` on Shift+`0`. `×` `÷` on AltGr of `¿` `?`.
 
 ## Physical keycaps (Yuzu)
 

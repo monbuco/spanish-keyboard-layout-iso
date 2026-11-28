@@ -4,7 +4,7 @@ The layout is XKB. It works on Ubuntu and on the other distributions that use XK
 
 There are two ways to install it. The user install is enough for GNOME and for desktops that read `~/.config/xkb`. The system install is needed if you use X11 with `setxkbmap`, or if you want the layout on the login screen.
 
-The name that appears is **Spanish (ISO Int)**. The bar indicator is **es** (same as other Spanish layouts).
+The name that appears is **Spanish (ISO Int)**. The bar indicator is **ESISO**.
 
 AltGr is the right Alt key. The base `` ` `` key is a literal backtick. Dead accents are `´`, `¨`, AltGr tilde `~`, AltGr+Shift grave and circumflex `` ` `` / `^` (for Portuguese), the macron, the caron, and the two dead dots. Space after a dead accent types the accent alone.
 

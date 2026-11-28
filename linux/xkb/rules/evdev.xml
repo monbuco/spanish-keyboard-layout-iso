@@ -6,7 +6,7 @@
       <configItem>
         <name>esiso</name>
         <!-- Keyboard indicator in the desktop bar (GNOME, etc.) -->
-        <shortDescription>es</shortDescription>
+        <shortDescription>ESISO</shortDescription>
         <description>Spanish (ISO Int)</description>
         <countryList>
           <iso3166Id>ES</iso3166Id>

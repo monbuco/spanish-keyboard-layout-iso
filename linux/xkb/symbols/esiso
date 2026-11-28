@@ -19,13 +19,13 @@ xkb_symbols "basic" {
     key <AE03> { [           3, numbersign, periodcentered, threesuperior ] }; // 3 # · ³
     key <AE04> { [           4,     dollar,         cent,  foursuperior ] }; // 4 $ ¢ ⁴
     key <AE05> { [           5,    percent,     EuroSign,  fivesuperior ] }; // 5 % € ⁵
-    key <AE06> { [           6,       less,     notsign,   sixsuperior ] }; // 6 < ¬ ⁶
-    key <AE07> { [           7,    greater,    copyright, sevensuperior ] }; // 7 > © ⁷
+    key <AE06> { [           6,       less, lessthanequal,   sixsuperior ] }; // 6 < ≤ ⁶
+    key <AE07> { [           7,    greater, greaterthanequal, sevensuperior ] }; // 7 > ≥ ⁷
     key <AE08> { [           8,  parenleft,      minutes, eightsuperior ] }; // 8 ( ′ ⁸
     key <AE09> { [           9, parenright,      seconds,  ninesuperior ] }; // 9 ) ″ ⁹
     key <AE10> { [           0,      equal,       degree,  zerosuperior ] }; // 0 = ° ⁰
-    key <AE11> { [ questiondown, exclamdown,    multiply,     plusminus ] }; // ¿ ¡ × ±
-    key <AE12> { [    question,     exclam,    division,        U2E2E ] }; // ? ! ÷ ⸮
+    key <AE11> { [ questiondown, exclamdown,     notsign,     plusminus ] }; // ¿ ¡ ¬ ±
+    key <AE12> { [    question,     exclam,    copyright,        U2E2E ] }; // ? ! © ⸮
 
 
     // Top letter row: { } [ ] right of P; AltGr + * on those keys.
@@ -55,11 +55,11 @@ xkb_symbols "basic" {
     key <AC09> { [           l,          L, Greek_lambda,         U20BA ] }; // λ ₺
     key <AC10> { [      ntilde,     Ntilde,       U2030,         U2031 ] }; // ñ Ñ ‰ ‱
     key <AC11> { [  dead_acute, dead_diaeresis,  dead_tilde,    dead_grave ] }; // ´ ¨ ~ ` (AltGr ~ dead for ã õ; AltGr+Shift ` dead for à)
-    key <AC12> { [  apostrophe,   quotedbl,  VoidSymbol, dead_circumflex ] }; // ' " · ^ (AltGr+Shift ^ dead for â ê ô)
+    key <AC12> { [  apostrophe,   quotedbl,    multiply, dead_circumflex ] }; // ' " × ^ (AltGr+Shift ^ dead for â ê ô)
 
 
     // ISO key left of Z: / \ | ( < > live on Shift of 6 / 7 )
-    key <LSGT> { [       slash,  backslash,         bar, greaterthanequal ] }; // / \ | ≥
+    key <LSGT> { [       slash,  backslash,         bar,      division ] }; // / \ | ÷
 
     // Bottom row: - _ where / ? is on US; ç on AltGr+C.
     key <AB01> { [           z,          Z, guillemotleft, leftdoublequotemark ] }; // « “

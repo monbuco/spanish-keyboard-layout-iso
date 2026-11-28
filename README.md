@@ -38,10 +38,10 @@ Letter row stays QWERTY. Map essentials (see layers below):
 - `{` `}` unshifted and `[` `]` on Shift, on the two keys right of `p`; AltGr `+` `*` on those keys
 - `/` `\` on the ISO key left of Z; `|` on AltGr of that key
 - `¿` `¡` to the right of `0`; `?` `!` on the next key
-- Shift of `1` is `&`; Shift of `6`/`7` are `<` `>`; Shift of `0` is `=`
+- Shift of `1` is `&`; Shift of `6`/`7` are `<` `>`; AltGr of `6`/`7` are `≤` `≥`; Shift of `0` is `=`
 - `ç` `Ç` on AltGr+C / AltGr+Shift+C; `æ` `œ` on AltGr+A / AltGr+O
 - Dead `` ` `` and `^` on AltGr+Shift of `´` and the following key (Portuguese)
-- `€` on AltGr+5; `×` `÷` on AltGr of `¿` `?`
+- `€` on AltGr+5; `×` on AltGr of `'`; `÷` on AltGr+Shift of `/`; `¬` `©` on AltGr of `¿` `?`
 
 ## Layers
 
@@ -77,11 +77,11 @@ Letter row stays QWERTY. Map essentials (see layers below):
 
 ```
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬─────────┐
-│ ^ │ º │ ª │ · │ ¢ │ € │ ¬ │ © │ ′ │ ″ │ ° │ × │ ÷ │ ◄─────  │
+│ ^ │ º │ ª │ · │ ¢ │ € │ ≤ │ ≥ │ ′ │ ″ │ ° │ ¬ │ © │ ◄─────  │
 ├───┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬───────┤
 │ Tab │ ∞ │ ω │ ε │ ρ │ τ │ ← │ → │ ∫ │ œ │ π │ + │ * │ Enter │
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
-│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ ~ │   │     │
+│ Caps │ æ │ σ │ δ │ φ │ γ │ θ │ ↓ │ ∂ │ λ │ ‰ │ ~ │ × │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
 │Shft│ | │ « │ » │ ç │ ∇ │ β │ ν │ μ │ ≈ │ ̣  │ ≠ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
@@ -97,7 +97,7 @@ Letter row stays QWERTY. Map essentials (see layers below):
 ├─────┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴┬──┴─┐     │
 │ Caps │ Æ │ ∑ │ Δ │ ƒ │ Γ │ α │ ↑ │ ¶ │ ₺ │ ‱ │ ` │ ^ │     │
 ├────┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴─┬─┴───┴─────┤
-│Shft│ ≥ │ “ │ ” │ Ç │ £ │ ₿ │ ₁ │ ₂ │ ₃ │ ˙ │ √ │   Shift    │
+│Shft│ ÷ │ “ │ ” │ Ç │ £ │ ₿ │ ₁ │ ₂ │ ₃ │ ˙ │ √ │   Shift    │
 └────┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴────────────┘
 ```
 
@@ -107,7 +107,7 @@ Letter row stays QWERTY. Map essentials (see layers below):
 - **Literals on `` ` ``:** base `` ` ``, Shift `~`, and AltGr `^` are all literal (not dead). Dead `^` is only AltGr+Shift+`'`.
 - **Portuguese:** AltGr+`´` then `a`/`o` → `ã`/`õ`; AltGr+Shift+`´` then `a` → `à`; AltGr+Shift+`'` then `a`/`e`/`o` → `â`/`ê`/`ô`. `ç` is AltGr+C.
 - **AltGr** is Right Alt (Option on macOS).
-- **Prose vs coding:** Spanish accents stay next to `ñ`; brackets `{` `}` / `[` `]` live unshifted/Shift next to `p` with AltGr `+` `*`. `/` `\` `|` on the ISO key left of Z; `&` on Shift+`1`; `<` `>` on Shift+`6`/`7`; `=` on Shift+`0`. `×` `÷` on AltGr of `¿` `?`.
+- **Prose vs coding:** Spanish accents stay next to `ñ`; brackets `{` `}` / `[` `]` live unshifted/Shift next to `p` with AltGr `+` `*`. `/` `\` `|` on the ISO key left of Z; `&` on Shift+`1`; `<` `>` / `≤` `≥` on Shift/AltGr of `6`/`7`; `=` on Shift+`0`. `×` on AltGr+`'`; `÷` on AltGr+Shift+`/`.
 
 ## Physical keycaps (Yuzu)
 

@@ -61,4 +61,4 @@ An update of the `xkb-data` package can rewrite the files in `/usr/share/X11/xkb
 
 ## Check
 
-With Spanish (ISO Int) active: `¿` sits unshifted to the right of `0`, and Shift on that key types `¡`. The next key is `?` / `!`. Shift+1 types `&`. Shift+0 types `=`. AltGr+5 types `€`. AltGr+C types `ç`. Right of `p`: dead `´` / `'`. Right of `ñ`: `{` `}`. The ISO key left of Z types `/` and `\`.
+With Spanish (ISO Int) active: `!` sits unshifted to the right of `0` (AltGr `¡`, Shift `+`). The next key is `?` (AltGr `¿`, Shift `*`). Shift+1 types `&`. Shift+0 types `=`. AltGr+5 types `€`. AltGr+C types `ç`. Right of `p`: dead `´` / `'`. Right of `ñ`: `{` `}`. The ISO key left of Z types `/` and `\`.
